@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteBase /dpwl-2522500026/
+
+# Biarkan file dan folder fisik dibuka langsung (seperti folder assets/, uploads/, dll.)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Arahkan URL ke index.php CodeIgniter
+RewriteRule ^(.*)$ index.php/$1 [L]
